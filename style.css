@@ -1,0 +1,66 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    overflow: hidden; /* Ніяких скроллів */
+    background-color: #000;
+    font-family: monospace;
+}
+
+#game-container {
+    width: 100vw;
+    height: 100vh;
+    position: absolute;
+    z-index: 1;
+}
+
+#ui-layer {
+    position: absolute;
+    z-index: 10;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-shadow: 2px 2px 0px #f00, -2px -2px 0px #00f; /* Легкий ВХС ефект тексту */
+    pointer-events: none; /* Щоб кліки проходили наскрізь до гри */
+}
+
+#instruction {
+    background: rgba(0, 0, 0, 0.7);
+    padding: 20px;
+    border: 1px solid #333;
+    pointer-events: auto; /* ВАЖЛИВО! Повертаємо можливість клікати */
+    cursor: pointer;
+    color: white;
+}
+
+/* Приховуємо мобільні контроли за замовчуванням */
+#mobile-controls {
+    display: none; 
+    position: absolute;
+    bottom: 20px;
+    width: 100%;
+    z-index: 20;
+    justify-content: space-between;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+/* Показуємо їх на малих екранах */
+@media (max-width: 768px) {
+    #instruction { 
+        display: block; /* Повертаємо видимість на телефонах */
+    }
+    #mobile-controls { 
+        display: flex; 
+    }
+}
+
+.joystick {
+    width: 100px;
+    height: 100px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+}

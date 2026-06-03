@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>/// WARNING ///</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #000;
+            color: #fff;
+            font-family: monospace;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+            overflow: hidden;
+            cursor: pointer;
+        }
+        
+        .warning-box {
+            max-width: 600px;
+            padding: 40px;
+            border: 1px solid #333;
+            background: rgba(10, 0, 0, 0.5);
+        }
+
+        h1 {
+            color: #ff3333;
+            letter-spacing: 5px;
+            text-shadow: 2px 0 0 blue, -2px 0 0 red;
+            margin-bottom: 30px;
+            animation: pulse 2s infinite;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+            color: #ccc;
+            margin-bottom: 20px;
+        }
+
+        .blink {
+            margin-top: 40px;
+            font-size: 16px;
+            color: #777;
+            animation: blinker 1.5s linear infinite;
+        }
+
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.8; }
+            100% { opacity: 1; }
+        }
+
+        @keyframes blinker {
+            50% { opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="warning-box">
+        <h1>УВАГА</h1>
+        <p>Цей інтерактивний досвід містить спалахи світла, візуальні спотворення та інтенсивний психологічний тиск.</p>
+        <p>Він не рекомендований для людей зі світлочутливою епілепсією, тривожними розладами або хворобами серця.</p>
+        <p>Для кращого досвіду радимо одягнути навушники і відкрити гру в повноекранному режимі. Граної гри!</p>
+        <div class="blink">[ КЛІКНІТЬ БУДЬ-ДЕ, ЩОБ ПОЧАТИ СПУСК ]</div>
+    </div>
+
+    <script>
+        // При кліку по екрану переходимо на першу локацію (Поле)
+        document.body.addEventListener('click', () => {
+            window.location.href = 'field.html'; 
+        });
+    </script>
+</body>
+</html>

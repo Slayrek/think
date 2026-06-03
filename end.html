@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <link rel="stylesheet" href="style.css">
+    <title>/// AWAKE ///</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #000;
+            color: #fff;
+            font-family: monospace;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: #fff;
+        }
+
+        .final-text {
+            font-size: 22px;
+            line-height: 2;
+            color: #888;
+            opacity: 0;
+            /* Плавна поява через 2 секунди після завантаження сторінки */
+            animation: fadeIn 5s ease-in-out 2s forwards;
+        }
+
+        .author {
+            margin-top: 50px;
+            font-size: 16px;
+            color: #444;
+            letter-spacing: 10px;
+            opacity: 0;
+            /* Ім'я з'являється ще пізніше */
+            animation: fadeIn 5s ease-in-out 7s forwards;
+        }
+
+        @keyframes fadeIn {
+            0% { opacity: 0; filter: blur(10px); }
+            100% { opacity: 1; filter: blur(0px); }
+        }
+
+        .replay {
+            font-size: 22px;
+            line-height: 2;
+            color: #888;
+            opacity: 0;
+            /* Плавна поява через 2 секунди після завантаження сторінки */
+            animation: fadeInReplay 5s ease-in-out 2s forwards;
+        }
+
+        @keyframes fadeInReplay {
+            0% { opacity: 0; filter: blur(10px); }
+            100% { opacity: 1; filter: blur(0px); }
+        }
+    </style>
+</head>
+<body>
+
+    <div>
+        <div class="final-text">
+            Жодна фраза з цієї гри не пуста.<br>
+            Кожна тягне за собою велечезний сенс...<br>
+            Просто подумай про очевидне.
+        </div>
+        
+        <div class="author">
+            A GAME BY ODTTE
+        </div>
+
+        <div class="replay">
+            <a href="field.html">REPLAY</a>
+        </div>
+
+    </div>
+
+</body>
+</html>

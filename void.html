@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>/// THE END ///</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/PointerLockControls.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/EffectComposer.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/RenderPass.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/ShaderPass.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/shaders/CopyShader.js"></script>
+</head>
+<body>
+    <div id="game-container"></div>
+    
+    <div id="interact-ui" style="display:none; position:absolute; top:60%; left:50%; transform:translate(-50%, -50%); z-index: 50; text-align: center;">
+        <p style="color: #ffffff; font-family: monospace; font-size: 18px; text-shadow: 2px 0 0 red, -2px 0 0 blue; margin-bottom: 10px;">[ Натисніть 'E', щоб заговорити ]</p>
+        <button id="mobile-interact-btn" style="display:none; padding: 15px 30px; background: rgba(255,255,255,0.1); border: 1px solid #fff; color: white; font-family: monospace; font-size: 16px; cursor: pointer;">ЗАГОВОРИТИ</button>
+    </div>
+
+    <div id="chat-container" style="display:none; position:absolute; top:50%; left:50%; transform:translate(-50%, -50%); z-index: 100; width: 80%; max-width: 600px; background: rgba(10,10,10,0.9); border: 1px solid #333; padding: 25px; font-family: monospace; color: #aaaaaa;">
+        <div id="chat-history" style="height: 200px; overflow-y: auto; margin-bottom: 15px; font-size: 16px; line-height: 1.5;"></div>
+        <p id="typing-indicator" style="display:none; color: #555555;">...</p>
+        <button id="reply-btn" style="display:none; width: 100%; padding: 12px; background: #111; color: #fff; border: 1px solid #444; cursor: pointer;">[ Відповісти ]</button>
+    </div>
+
+    <script src="js/shaders.js"></script>
+    <script src="js/controls.js"></script>
+    <script src="js/void.js"></script>
+</body>
+</html>
